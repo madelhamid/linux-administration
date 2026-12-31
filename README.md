@@ -4,8 +4,6 @@ Oleh: **Muhammad**
 
 Dokumentasi instalasi Ubuntu Server di VirtualBox, manajemen user, group & permission, serta instalasi Nginx.
 
-📄 [Versi PDF](docs/Sesi4_DevOps_Muhammad.pdf)
-
 ## Part 1 : Instalasi & Konfigurasi Ubuntu Server
 
 ### Install Virtual Box
